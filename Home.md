@@ -1,1 +1,1 @@
-Welcome to the MaterialAlertDialog wiki!
+Welcome to the Documentation of the MaterialAlertDialog library.
