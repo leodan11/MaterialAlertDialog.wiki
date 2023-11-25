@@ -21,6 +21,16 @@ MaterialAlertDialogEvents.Builder(context)
                 .create()
                 .show()
 ```
+# Types
+
+There are different types you can use.
+
+1. `AlertDialogEvents.Type.CUSTOM` Shows the icon without predefined elements. Configure it to your style.
+2. `AlertDialogEvents.Type.ERROR` Shows the circle in red with an error icon.
+3. `AlertDialogEvents.Type.HELP` Displays the circle in secondaryColor with a help icon.
+4. `AlertDialogEvents.Type.INFORMATION` Displays the circle in primaryColor with an information icon.
+5. `AlertDialogEvents.Type.SUCCESS` Shows the circle in green with a check icon.
+6. `AlertDialogEvents.Type.WARNING` Shows the circle in yellow with a warning icon.
 
 
 # Attributes
