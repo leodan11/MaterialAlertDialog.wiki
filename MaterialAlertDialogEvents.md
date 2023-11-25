@@ -10,7 +10,7 @@ In code:
 ```kotlin
 MaterialAlertDialogEvents.Builder(context)
                 .setIcon(R.drawable.ic_resource)
-                .setBackgroundColorSpan(com.github.leodan11.alertdialog.R.color.Success)
+                .setBackgroundColorSpanRGB(Color.rgb(123,200,150))
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setDetails("Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.")
@@ -31,7 +31,8 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
 | Icon  | Set the drawable resource to be used in the icon  | Int  | `R.drawable.ic_help`  | `setIcon()`  |
-| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | Int  | `com.google.android.material.R.color.background_material_light`  | `setBackgroundColorSpan()`  |
+| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | Int  | N/A  | `setBackgroundColorSpan()`  |
+| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | Int  | N/A  | `setBackgroundColorSpanRGB()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | Int  | `400`  | `setDetailsScrollHeightSpan()`  |
 | Type  | Set material dialog type  | AlertDialogEvents.Type  | `AlertDialogEvents.Type.CUSTOM`  | `setIcon()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
