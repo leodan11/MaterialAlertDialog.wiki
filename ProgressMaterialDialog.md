@@ -14,7 +14,11 @@ ProgressMaterialDialog.Builder(context)
                 .setMessage("What is Lorem Ipsum?")
                 .setIndeterminable(true)
                 .setCancelable(false)
-                .setNegativeButton(null, R.drawable.ic_baseline_close) { dialog, _ -> dialog?.dismiss() }
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
                 .create()
                 .show()
 ```
