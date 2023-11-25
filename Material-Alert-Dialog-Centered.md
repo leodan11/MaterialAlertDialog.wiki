@@ -30,7 +30,8 @@ MaterialAlertDialogCentered offers several attributes for a deeper view configur
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
 | Icon  |  Set the drawable resource to be used in the icon  | Int  | `R.drawable.ic_information`  | `setIcon()`  |
-| IconBackgroundTint  | Set background tint for icon  | Int  | N/A  | `setIconBackgroundTint()`  |
+| Icon Background Tint  | Set background tint for icon  | Int  | N/A  | `setIconBackgroundTint()`  |
+| Icon Background Tint  | Set background tint for icon  | Int  | N/A  | `setIconBackgroundTintRGB()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
