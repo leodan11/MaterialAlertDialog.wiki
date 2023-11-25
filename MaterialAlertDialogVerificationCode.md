@@ -13,8 +13,16 @@ In code:
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setCancelable(false)
-                .setPositiveButton(null) { dialog, _, _, _, _ -> dialog.dismiss() }
-                .setNegativeButton(null, R.drawable.ic_baseline_close) { dialog, _ -> dialog?.dismiss() }
+                .setPositiveButton(null, object : MaterialDialogInterface.OnChildClickListenerInput{
+                    override fun onClick(dialog: MaterialDialogInterface?, code: String?, reason: String?, numberDecimal: Double?, valuePercentage: Double?) {
+                        TODO("Not yet implemented")
+                    }
+                 })
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
                 .create()
                 .show()
 ```
