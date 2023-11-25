@@ -1,1 +1,53 @@
-MaterialAlertDialogVerificationCode
+Create and display a code validation dialog box with 6-digit net value, and you can add additional information.
+
+# Usage
+
+![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_verification_code.jpg)
+
+
+In code:
+
+```kotlin
+ MaterialAlertDialogVerificationCode.Builder(context)
+                .setIcon(R.drawable.ic_baseline_light_mode)
+                .setTitle("Lorem Ipsum")
+                .setMessage("What is Lorem Ipsum?")
+                .setCancelable(false)
+                .setPositiveButton(null) { dialog, _, _, _, _ -> dialog.dismiss() }
+                .setNegativeButton(null, R.drawable.ic_baseline_close) { dialog, _ -> dialog?.dismiss() }
+                .create()
+                .show()
+```
+
+# Type Extras
+
+2 additional entries can be added to the dialog. Which are specified below
+
+* `AlertDialogVerificationCode.InputType.DECIMAL_NUMBER` Prompt the user for a value to perform any numerical calculation.
+
+* `AlertDialogVerificationCode.InputType.PERCENTAGE` Prompt the user for a value to perform percentage calculations.
+
+
+# Attributes
+
+MaterialAlertDialogVerificationCode offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+
+| Name  | Description  | Values  | Default  | Related method(s)  |
+|:---:|:---:|:---:|:---:|:---:|
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
+| Icon  |  Set the drawable resource to be used in the icon  | Int  | N/A  | `setIcon()`  |
+| Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
+| Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
+| Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Inputs  | Set other verification actions 2 maximum  | `List<InputAlertDialog>`  | N/A  | `setInputs()`  |
+| PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
+| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
+
+
+If you want to add more functionality to dialog events, you can use the following methods to capture the actions.
+* When the `dismiss` option is called from the dialog box, you can use the `setOnDismissListener` method to perform additional actions.
+* When the `cancel` option is called from the dialog box, you can use the `setOnCancelListener` method to perform additional actions.
+* When the `show` option is called from the dialog box, you can use the `setOnShowListener` method to perform additional actions.
