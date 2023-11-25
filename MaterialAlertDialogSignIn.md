@@ -12,8 +12,17 @@ MaterialAlertDialogSignIn.Builder(context)
                 .setIcon(R.drawable.ic_baseline_light_mode)
                 .setTitle("Lorem Ipsum")
                 .setCancelable(false)
-                .setPositiveButton(null) { dialog, _, _ -> dialog?.dismiss() }
-                .setNegativeButton(null, R.drawable.ic_baseline_close) { dialog, _ -> dialog?.dismiss() }
+                .setPositiveButton(null, object : MaterialDialogInterface.OnClickInvokedCallback{
+                    override fun onClick(dialog: MaterialDialogInterface?, username: String?, password: String?) {
+                        TODO("Not yet implemented")
+                    }
+
+                 })
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
                 .create()
                 .show()
 ```
