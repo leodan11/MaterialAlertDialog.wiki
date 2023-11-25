@@ -15,9 +15,21 @@ MaterialAlertDialogEvents.Builder(context)
                 .setMessage("What is Lorem Ipsum?")
                 .setDetails("Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.")
                 .setCancelable(false)
-                .setPositiveButton(null) { dialog, _ -> dialog?.dismiss() }
-                .setNeutralButton(null) { dialog, _ -> dialog?.dismiss() }
-                .setNegativeButton(null, R.drawable.ic_resource) { dialog, _ -> dialog?.dismiss() }
+                .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
+                .setNeutralButton(null, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                        TODO("Not yet implemented")
+                    }
+                 })
                 .create()
                 .show()
 ```
