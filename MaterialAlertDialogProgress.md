@@ -24,7 +24,7 @@ MaterialAlertDialogProgress offers several attributes for a deeper view configur
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
 | Icon  |  Set the animated drawable resource to be used in the icon  | Int  | `R.drawable.ic_animated_default`  | `setIcon()`  |
-| Animated Vector  | Set background tint for icon  | Boolean  | true  | `setAnimatedVectorDrawable()`  |
+| Animated Vector  | Set for the animated vector to start its animation  | Boolean  | true  | `setAnimatedVectorDrawable()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
