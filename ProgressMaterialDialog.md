@@ -15,7 +15,7 @@ ProgressMaterialDialog.Builder(context)
                 .setIndeterminable(true)
                 .setCancelable(false)
                 .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
-                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
+                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
                         TODO("Not yet implemented")
                     }
                  })
