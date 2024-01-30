@@ -14,7 +14,7 @@ ProgressMaterialDialog.Builder(context)
                 .setMessage("What is Lorem Ipsum?")
                 .setIndeterminable(true)
                 .setCancelable(false)
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
                         TODO("Not yet implemented")
                     }
@@ -35,10 +35,12 @@ ProgressMaterialDialog offers several attributes for a deeper view configuration
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
+| Details  | Sets the details to display. Only Linear  | `String`, `Int`  | N/A  | `setDetailsLinearProgress()`  |
+| StyleProgress  | Set style progress  | `MaterialAlertDialog.Type`  | `MaterialAlertDialog.Type.CIRCULAR`  | `setStyleProgress()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
 | Indeterminable  | Set whether progress will be indeterminate  | Boolean  | false  | `setIndeterminable()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an ProgressMaterialDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
