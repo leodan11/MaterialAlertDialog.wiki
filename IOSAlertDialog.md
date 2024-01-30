@@ -1,33 +1,37 @@
-Create and display a progress dialog with a vector animated as loader.
+Create and display an iOS-style alert dialog.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress.gif)
+![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_alert_dialog.jpg)
 
 
 In code:
 
 ```kotlin
-MaterialAlertDialogProgress.Builder(context)
-                .setTitle("Lorem Ipsum")
-                .setMessage("What is Lorem Ipsum?")
-                .create()
-                .show()
+IOSAlertDialog.Builder(context)
+                    .setTitle("Lorem Ipsum")
+                    .setMessage("What is Lorem Ipsum?")
+                    .setCancelable(false)
+                    .setPositiveButton(null) { dialog, _ -> dialog?.dismiss() }
+                    .setNegativeButton(null) { dialog, _ -> dialog?.dismiss() }
+                    .create()
+                    .show()
 ```
 
 
 # Attributes
 
-MaterialAlertDialogProgress offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+IOSAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the animated drawable resource to be used in the icon  | Int  | `R.drawable.ic_baseline_animated_default`  | `setIcon()`  |
-| Animated Vector  | Set for the animated vector to start its animation  | Boolean  | true  | `setAnimatedVectorDrawable()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
+| OrientationButton  | Sets orientation button  | `IOSDialog.Orientation`  | `IOSDialog.Orientation.HORIZONTAL`  | `setOrientationButton()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
+| NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogProgress with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
