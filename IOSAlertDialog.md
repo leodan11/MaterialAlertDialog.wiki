@@ -33,7 +33,7 @@ IOSAlertDialog offers several attributes for a deeper view configuration, the fo
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogProgress with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an IOSAlertDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
