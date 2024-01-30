@@ -12,13 +12,13 @@ MaterialAlertDialogSignIn.Builder(context)
                 .setIcon(R.drawable.ic_baseline_light_mode)
                 .setTitle("Lorem Ipsum")
                 .setCancelable(false)
-                .setPositiveButton(null, object : MaterialDialogInterface.OnClickInvokedCallback{
+                .setPositiveButton(null, object : MaterialDialogInterface.OnClickSignInListener {
                     override fun onClick(dialog: MaterialDialogInterface?, username: String?, password: String?) {
                         TODO("Not yet implemented")
                     }
 
                  })
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
                         TODO("Not yet implemented")
                     }
@@ -39,10 +39,10 @@ MaterialAlertDialogSignIn offers several attributes for a deeper view configurat
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`   | N/A  | `setIconTintColor()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | false  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an MaterialAlertDialogSignIn with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
