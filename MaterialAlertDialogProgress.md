@@ -23,13 +23,13 @@ MaterialAlertDialogProgress offers several attributes for a deeper view configur
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the animated drawable resource to be used in the icon  | Int  | `R.drawable.ic_animated_default`  | `setIcon()`  |
+| Icon  |  Set the animated drawable resource to be used in the icon  | Int  | `R.drawable.ic_baseline_animated_default`  | `setIcon()`  |
 | Animated Vector  | Set for the animated vector to start its animation  | Boolean  | true  | `setAnimatedVectorDrawable()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an MaterialAlertDialogProgress with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
