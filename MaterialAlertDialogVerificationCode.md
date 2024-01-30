@@ -13,12 +13,12 @@ In code:
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setCancelable(false)
-                .setPositiveButton(null, object : MaterialDialogInterface.OnChildClickListenerInput{
+                .setPositiveButton(null, object : MaterialDialogInterface.OnClickVerificationCodeListener {
                     override fun onClick(dialog: MaterialDialogInterface?, code: String?, reason: String?, numberDecimal: Double?, valuePercentage: Double?) {
                         TODO("Not yet implemented")
                     }
                  })
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
+                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
                         TODO("Not yet implemented")
                     }
@@ -47,11 +47,11 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | false  | `setCancelable()`  |
 | Inputs  | Set other verification actions 2 maximum  | `List<InputAlertDialog>`  | N/A  | `setInputs()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an MaterialAlertDialogVerificationCode with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
