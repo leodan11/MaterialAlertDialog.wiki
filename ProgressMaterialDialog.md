@@ -23,6 +23,14 @@ ProgressMaterialDialog.Builder(context)
                 .show()
 ```
 
+# Type Style
+
+2 additional entries can be added to the dialog. Which are specified below
+
+* `MaterialAlertDialog.Type.CIRCULAR` Show progress in a circular way.
+
+* `MaterialAlertDialog.Type.LINEAR` Show progress linearly.
+
 
 # Attributes
 
