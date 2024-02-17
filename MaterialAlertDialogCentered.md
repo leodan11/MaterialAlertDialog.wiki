@@ -9,6 +9,7 @@ In code:
 
 ```kotlin
 MaterialAlertDialogCentered.Builder(context)
+                .setIcon(R.drawable.ic_resource)
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setCancelable(false)
@@ -28,18 +29,20 @@ MaterialAlertDialogCentered offers several attributes for a deeper view configur
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the drawable resource to be used in the icon  | Int  | `R.drawable.ic_information`  | `setIcon()`  |
-| Icon Background Tint  | Set background tint for icon  | Int  | N/A  | `setIconBackgroundTint()`  |
-| Icon Background Tint  | Set background tint for icon  | Int  | N/A  | `setIconBackgroundTintRGB()`  |
-| Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
-| Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
-| PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
-| NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
-| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
-| show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
+| Builder | Creates a builder for an alert dialog that uses the default alert dialog theme | Context | N/A  | `Builder()` |
+| Animation | Set the json animation resource to be used on the icon | Int  | N/A  | `setAnimation()` |
+| Image | Set the drawable resource to be used in the icon | Int  | N/A  | `setImage()` |
+| Icon | Set the drawable resource to be used in the icon | Int  | N/A  | `setIcon()` |
+| Icon Background Tint  | Set background tint for icon | Int  | N/A  | `setIconBackgroundTint()` |
+| Icon Background Tint  | Set background tint for icon | Int  | N/A  | `setIconBackgroundTintRGB()` |
+| Title | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
+| Message | Sets the message to display | `String`, `Int` | N/A  | `setMessage()`  |
+| Cancelable | Sets whether the dialog is cancelable or not | Boolean | true | `setCancelable()` |
+| PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setPositiveButton()` |
+| NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNeutralButton()` |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNegativeButton()` |
+| create | Creates an MaterialAlertDialogCentered with the arguments supplied to this builder  | -  | -  | `create()`  |
+| show | Start the dialog and display it on screen | -  | - | `show()` |
 
 
 If you want to add more functionality to dialog events, you can use the following methods to capture the actions.
