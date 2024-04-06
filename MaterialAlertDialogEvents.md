@@ -10,7 +10,7 @@ In code:
 ```kotlin
 MaterialAlertDialogEvents.Builder(context)
                 .setIcon(R.drawable.ic_resource)
-                .setBackgroundColorSpanRGB(Color.rgb(123,200,150))
+                .setBackgroundColorSpanRGB(Color.rgb(60, 100, 200))
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setDetails("Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.")
@@ -38,11 +38,12 @@ MaterialAlertDialogEvents.Builder(context)
 There are different types you can use.
 
 1. `AlertDialogEvents.Type.CUSTOM` Shows the icon without predefined elements. Configure it to your style.
-2. `AlertDialogEvents.Type.ERROR` Shows the circle in red with an error icon.
-3. `AlertDialogEvents.Type.HELP` Displays the circle in secondaryColor with a help icon.
-4. `AlertDialogEvents.Type.INFORMATION` Displays the circle in primaryColor with an information icon.
-5. `AlertDialogEvents.Type.SUCCESS` Shows the circle in green with a check icon.
-6. `AlertDialogEvents.Type.WARNING` Shows the circle in yellow with a warning icon.
+2. `AlertDialogEvents.Type.ERROR` Shows the half triangle in red with an error icon.
+3. `AlertDialogEvents.Type.HELP` Displays the half triangle in secondaryColor with a help icon.
+4. `AlertDialogEvents.Type.INFORMATION` Displays the half triangle in primaryColor with an information icon.
+5. `AlertDialogEvents.Type.SUCCESS` Shows the half triangle in green with a check icon.
+6. `AlertDialogEvents.Type.WARNING` Shows the half triangle in yellow with a warning icon.
+7. `AlertDialogEvents.Type.WITHOUT_INTERNET` Shows the half triangle in yellow with a wifi alert icon.
 
 
 # Attributes
