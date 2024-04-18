@@ -26,16 +26,16 @@ AboutMaterialDialog offers several attributes for a deeper view configuration, t
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
 | BackgroundIconTintColor  | Set background tint for icon | `Int`, `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
 | BackgroundIconTintColor  | Set background tint for icon | `IntRes`  | N/A  | `setIconTintColorRes()`  |
-| Icon  | Set the drawable resource to be used in the icon | Int  | `R.drawable.ic_baseline_help`  | `setApplicationIcon()`  |
-| DetailsScrollHeightSpan  | Set the maximum scroll size | Int  | `400`  | `setDetailsScrollHeightSpan()`  |
+| Icon  | Set the drawable resource to be used in the icon | `Int`  | `R.drawable.ic_baseline_help`  | `setApplicationIcon()`  |
+| DetailsScrollHeightSpan  | Set the maximum scroll size | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
 | Title  | Set the application name displayed  | `String`, `Int`  | N/A  | `setApplicationName()`  |
 | Message  | Sets the version to display  | `String`, `Int`  | N/A  | `setApplicationVersion()`  |
 | Span  | Sets the legalese to display  | `String`, `Int`  | N/A  | `setApplicationLegalese()`  |
 | Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setApplicationDetails()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
