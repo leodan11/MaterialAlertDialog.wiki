@@ -28,6 +28,7 @@ Welcome to the Documentation of the MaterialAlertDialog library.
 
 > [MaterialAlertDialogInput](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput)
 * [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#usage)
+* [Types](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#types)
 * [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#attributes)
 
 > [MaterialAlertDialogProgress](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgress)
