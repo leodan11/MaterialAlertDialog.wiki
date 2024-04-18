@@ -57,7 +57,7 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int` or `rgb(R,G,B)`  | N/A  | `setBackgroundColorSpan()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
-| Type  | Set material dialog type  | `AlertDialogEvents.Type`  | `AlertDialogEvents.Type.CUSTOM`  | `setIcon()`  |
+| Type  | Set material dialog type  | `AlertDialogEvents.Type`  | `AlertDialogEvents.Type.CUSTOM`  | `setType()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setDetails()`  |
