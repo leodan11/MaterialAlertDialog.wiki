@@ -41,6 +41,7 @@ ProgressMaterialDialog offers several attributes for a deeper view configuration
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
 | Icon  |  Set the drawable resource to be used in the icon  | Int  | N/A  | `setIcon()`  |
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
+| Icon Tint Color  | Set background tint for icon  | `IntRes`  | N/A  | `setIconTintColorRes()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display. Only Linear  | `String`, `Int`  | N/A  | `setDetailsLinearProgress()`  |
