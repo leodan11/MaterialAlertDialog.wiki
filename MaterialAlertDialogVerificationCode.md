@@ -42,13 +42,14 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the drawable resource to be used in the icon  | Int  | N/A  | `setIcon()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
+| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | N/A  | `setIcon()`  |
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
+| Icon Tint Color  | Set background tint for icon  | `IntRes` | N/A  | `setIconTintColorRes()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
-| NeedReason  | Specify the reason for the action  | Boolean  | true  | `setNeedReason()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | false  | `setCancelable()`  |
+| NeedReason  | Specify the reason for the action  | `Boolean`  | `true`  | `setNeedReason()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
 | Inputs  | Set other verification actions 2 maximum  | `List<InputAlertDialog>`  | N/A  | `setInputs()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
