@@ -20,6 +20,15 @@ MaterialAlertDialogInput.Builder(context)
                     .show()
 ```
 
+# Types
+There are different types you can use
+1. `MaterialAlertDialog.InputType.DECIMAL_NUMBER`. Displays a text entry of type decimal number.
+2. `MaterialAlertDialog.InputType.EMAIL`. Displays an email type text entry.
+3. `MaterialAlertDialog.InputType.NUMBER`. Displays a numeric text entry.
+4. `MaterialAlertDialog.InputType.PASSWORD`. Displays a password type text entry.
+5. `MaterialAlertDialog.InputType.PHONE`. Displays a phone number type text entry.
+6. `MaterialAlertDialog.InputType.TEXT`. Displays a text entry.
+
 
 # Attributes
 
@@ -27,16 +36,17 @@ MaterialAlertDialogInput offers several attributes for a deeper view configurati
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the drawable resource to be used in the icon  | Int  | N/A   | `setIcon()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
+| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | N/A   | `setIcon()`  |
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`   | N/A  | `setIconTintColor()`  |
+| Icon Tint Color  | Set background tint for icon  | `IntRes`   | N/A  | `setIconTintColorRes()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | CounterMaxLength  | Set counter-max length | `Int`  | N/A  | `setCounterMaxLength()`  |
 | StartIcon  | Set an icon at the start  | `(@DrawableRes, String, listener?)`  | N/A  | `setStartIconLayoutInput()`  |
 | EndIcon  | Set an icon at the end  | `(@DrawableRes, String, listener?)`  | N/A  | `setEndIconLayoutInput()`  |
-| InputBase  | Set inputs to be displayed  | `InputAlertDialog`  | Text instance of type Input AlertDialog  | `setInitInput()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | false  | `setCancelable()`  |
+| InputBase  | Set inputs to be displayed  | `InputAlertDialog`  | `MaterialAlertDialog.InputType.TEXT`  | `setInitInput()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogInput with the arguments supplied to this builder  | -  | -  | `create()`  |
