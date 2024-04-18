@@ -10,7 +10,7 @@ In code:
 ```kotlin
 MaterialAlertDialogEvents.Builder(context)
                 .setIcon(R.drawable.ic_resource)
-                .setBackgroundColorSpanRGB(Color.rgb(60, 100, 200))
+                .setBackgroundColorSpan(60, 100, 200)
                 .setTitle("Lorem Ipsum")
                 .setMessage("What is Lorem Ipsum?")
                 .setDetails("Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.")
@@ -43,7 +43,7 @@ There are different types you can use.
 4. `AlertDialogEvents.Type.INFORMATION` Displays the half triangle in primaryColor with an information icon.
 5. `AlertDialogEvents.Type.SUCCESS` Shows the half triangle in green with a check icon.
 6. `AlertDialogEvents.Type.WARNING` Shows the half triangle in yellow with a warning icon.
-7. `AlertDialogEvents.Type.WITHOUT_INTERNET` Shows the half triangle in yellow with a wifi alert icon.
+7. `AlertDialogEvents.Type.WITHOUT_INTERNET` Shows the half triangle in orange with a wifi alert icon.
 
 
 # Attributes
@@ -52,16 +52,16 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  | Set the drawable resource to be used in the icon  | Int  | `R.drawable.ic_help`  | `setIcon()`  |
-| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | Int  | N/A  | `setBackgroundColorSpan()`  |
-| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | Int  | N/A  | `setBackgroundColorSpanRGB()`  |
-| DetailsScrollHeightSpan  |  Set the maximum scroll size  | Int  | `400`  | `setDetailsScrollHeightSpan()`  |
-| Type  | Set material dialog type  | AlertDialogEvents.Type  | `AlertDialogEvents.Type.CUSTOM`  | `setIcon()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
+| Icon  | Set the drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_help`  | `setIcon()`  |
+| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int` or `rgb(R,G,B)`  | N/A  | `setBackgroundColorSpan()`  |
+| BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
+| DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
+| Type  | Set material dialog type  | `AlertDialogEvents.Type`  | `AlertDialogEvents.Type.CUSTOM`  | `setIcon()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setDetails()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
