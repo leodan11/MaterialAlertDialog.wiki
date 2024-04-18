@@ -21,9 +21,9 @@ IOSProgressDialog offers several attributes for a deeper view configuration, the
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | create  | Creates an IOSProgressDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
