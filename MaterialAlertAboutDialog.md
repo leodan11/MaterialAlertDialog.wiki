@@ -28,6 +28,7 @@ AboutMaterialDialog offers several attributes for a deeper view configuration, t
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
 | BackgroundIconTintColor  | Set background tint for icon | `Int`, `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
+| BackgroundIconTintColor  | Set background tint for icon | `IntRes`  | N/A  | `setIconTintColorRes()`  |
 | Icon  | Set the drawable resource to be used in the icon | Int  | `R.drawable.ic_baseline_help`  | `setApplicationIcon()`  |
 | DetailsScrollHeightSpan  | Set the maximum scroll size | Int  | `400`  | `setDetailsScrollHeightSpan()`  |
 | Title  | Set the application name displayed  | `String`, `Int`  | N/A  | `setApplicationName()`  |
