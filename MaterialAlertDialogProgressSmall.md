@@ -21,11 +21,11 @@ MaterialAlertDialogProgressSmall offers several attributes for a deeper view con
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
-| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | Context  | N/A  | `Builder()`  |
-| Icon  |  Set the animated drawable resource to be used in the icon  | Int  | `R.drawable.ic_baseline_animated_default`  | `setIcon()`  |
-| Animated Vector  | Set for the animated vector to start its animation  | Boolean  | true  | `setAnimatedVectorDrawable()`  |
+| Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
+| Icon  |  Set the animated drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_baseline_animated_default`  | `setIcon()`  |
+| Animated Vector  | Set for the animated vector to start its animation  | `Boolean`  | `true`  | `setAnimatedVectorDrawable()`  |
 | Message  | Sets the message to display  | `null`, `String`, `Int`  | N/A  | `setMessage()`  |
-| Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
+| Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | create  | Creates an MaterialAlertDialogProgressSmall with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
