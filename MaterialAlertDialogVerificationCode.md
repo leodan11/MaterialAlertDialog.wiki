@@ -31,9 +31,11 @@ In code:
 
 2 additional entries can be added to the dialog. Which are specified below
 
-* `AlertDialogVerificationCode.InputType.DECIMAL_NUMBER` Prompt the user for a value to perform any numerical calculation.
+[InputCodeExtra](https://github.com/leodan11/MaterialAlertDialog/blob/master/AlertDialog/src/main/java/com/github/leodan11/alertdialog/io/models/InputCodeExtra.kt)
 
-* `AlertDialogVerificationCode.InputType.PERCENTAGE` Prompt the user for a value to perform percentage calculations.
+* `AlertDialog.Input.DECIMAL_NUMBER` Prompt the user for a value to perform any numerical calculation.
+
+* `AlertDialog.Input.PERCENTAGE` Prompt the user for a value to perform percentage calculations.
 
 
 # Attributes
@@ -50,7 +52,7 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | NeedReason  | Specify the reason for the action  | `Boolean`  | `true`  | `setNeedReason()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
-| Inputs  | Set other verification actions 2 maximum  | `List<InputAlertDialog>`  | N/A  | `setInputs()`  |
+| Inputs  | Set other verification actions 2 maximum  | `List<InputCodeExtra>`  | N/A  | `setInputs()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogVerificationCode with the arguments supplied to this builder  | -  | -  | `create()`  |
