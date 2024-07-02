@@ -27,9 +27,9 @@ ProgressMaterialDialog.Builder(context)
 
 2 additional entries can be added to the dialog. Which are specified below
 
-* `MaterialAlertDialog.Type.CIRCULAR` Show progress in a circular way.
+* `AlertDialog.Progress.CIRCULAR` Show progress in a circular way.
 
-* `MaterialAlertDialog.Type.LINEAR` Show progress linearly.
+* `AlertDialog.Progress.LINEAR` Show progress linearly.
 
 
 # Attributes
@@ -45,7 +45,7 @@ ProgressMaterialDialog offers several attributes for a deeper view configuration
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display. Only Linear  | `String`, `Int`  | N/A  | `setDetailsLinearProgress()`  |
-| StyleProgress  | Set style progress  | `MaterialAlertDialog.Type`  | `MaterialAlertDialog.Type.CIRCULAR`  | `setStyleProgress()`  |
+| StyleProgress  | Set style progress  | `AlertDialog.Progress`  | `AlertDialog.Progress.CIRCULAR`  | `setStyleProgress()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
 | Indeterminable  | Set whether progress will be indeterminate  | Boolean  | false  | `setIndeterminable()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
