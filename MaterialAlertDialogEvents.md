@@ -37,13 +37,13 @@ MaterialAlertDialogEvents.Builder(context)
 
 There are different types you can use.
 
-1. `AlertDialogEvents.Type.CUSTOM` Shows the icon without predefined elements. Configure it to your style.
-2. `AlertDialogEvents.Type.ERROR` Shows the half triangle in red with an error icon.
-3. `AlertDialogEvents.Type.HELP` Displays the half triangle in secondaryColor with a help icon.
-4. `AlertDialogEvents.Type.INFORMATION` Displays the half triangle in primaryColor with an information icon.
-5. `AlertDialogEvents.Type.SUCCESS` Shows the half triangle in green with a check icon.
-6. `AlertDialogEvents.Type.WARNING` Shows the half triangle in yellow with a warning icon.
-7. `AlertDialogEvents.Type.WITHOUT_INTERNET` Shows the half triangle in orange with a wifi alert icon.
+1. `AlertDialog.State.CUSTOM` Shows the icon without predefined elements. Configure it to your style.
+2. `AlertDialog.State.ERROR` Shows the half triangle in red with an error icon.
+3. `AlertDialog.State.HELP` Displays the half triangle in secondaryColor with a help icon.
+4. `AlertDialog.State.INFORMATION` Displays the half triangle in primaryColor with an information icon.
+5. `AlertDialog.State.SUCCESS` Shows the half triangle in green with a check icon.
+6. `AlertDialog.State.WARNING` Shows the half triangle in yellow with a warning icon.
+7. `AlertDialog.State.WITHOUT_INTERNET` Shows the half triangle in orange with a wifi alert icon.
 
 
 # Attributes
@@ -57,7 +57,7 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int` or `rgb(R,G,B)`  | N/A  | `setBackgroundColorSpan()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
-| Type  | Set material dialog type  | `AlertDialogEvents.Type`  | `AlertDialogEvents.Type.CUSTOM`  | `setType()`  |
+| Type  | Set material dialog type  | `AlertDialog.State`  | `AlertDialog.State.CUSTOM`  | `setType()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setDetails()`  |
