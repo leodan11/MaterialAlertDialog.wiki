@@ -8,7 +8,7 @@ Create and display a progress dialog with an animated vector as the loader. With
 In code:
 
 ```kotlin
-MaterialAlertDialogProgressSmall.Builder(context)
+ProgressAlertDialog.Builder(context)
                 .setMessage(null)
                 .create()
                 .show()
@@ -17,13 +17,14 @@ MaterialAlertDialogProgressSmall.Builder(context)
 
 # Attributes
 
-MaterialAlertDialogProgressSmall offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+ProgressAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
-| Icon  |  Set the animated drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_baseline_animated_default`  | `setIcon()`  |
+| Icon  |  Set the animated drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_baseline_animated_morphing_animals`  | `setIcon()`  |
 | Animated Vector  | Set for the animated vector to start its animation  | `Boolean`  | `true`  | `setAnimatedVectorDrawable()`  |
+| Animated Vector Loop  | Set animated vector loop  | `Boolean`  | `false`  | `setLoopAnimatedVectorDrawable()`  |
 | Message  | Sets the message to display  | `null`, `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | create  | Creates an MaterialAlertDialogProgressSmall with the arguments supplied to this builder  | -  | -  | `create()`  |
