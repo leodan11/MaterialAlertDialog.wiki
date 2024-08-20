@@ -53,7 +53,7 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
-| Icon  | Set the drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_help`  | `setIcon()`  |
+| Icon  | Set the drawable resource to be used in the icon  | `Int`  | `R.mipmap.ic_launcher_round`  | `setIcon()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int` or `rgb(R,G,B)`  | N/A  | `setBackgroundColorSpan()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
