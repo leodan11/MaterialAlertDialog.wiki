@@ -1,54 +1,64 @@
 Welcome to the Documentation of the MaterialAlertDialog library.
 
-# Content
+## Installation
 
-> [Getting Started](https://github.com/leodan11/MaterialAlertDialog/wiki/Getting-Started)
-* [Add dependency](https://github.com/leodan11/MaterialAlertDialog/wiki/Getting-Started#add-dependency)
+#### Gradle
 
-> [IOSAlertDialog](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSAlertDialog)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSAlertDialog#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSAlertDialog#attributes)
+- Step 1. Add the JitPack repository to your build file. Add it in your root build.gradle at the end of repositories:
 
-> [IOSProgressDialog](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSProgressDialog)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSProgressDialog#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/IOSProgressDialog#attributes)
+```gradle
+allprojects {
+  repositories {
+      maven { url 'https://jitpack.io' }
+      }
+  }
+```
 
-> [MaterialAlertAboutDialog](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertAboutDialog)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertAboutDialog#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertAboutDialog#attributes)
+- Step 2. Add the dependency
 
-> [MaterialAlertDialogCentered](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogCentered)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogCentered#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogCentered#attributes)
+```gradle
+dependencies {
+    implementation 'com.github.leodan11:MaterialAlertDialog:{latest_version}'
+}
+```
 
-> [MaterialAlertDialogEvents](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogEvents)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogEvents#usage)
-* [Types](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogEvents#types)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogEvents#attributes)
+#### Kotlin
 
-> [MaterialAlertDialogInput](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#usage)
-* [Types](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#types)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogInput#attributes)
+- Step 1. Add the JitPack repository to your build file. Add it in your root build.gradle at the end of repositories:
 
-> [MaterialAlertDialogProgress](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgress)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgress#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgress#attributes)
+```kotlin
+repositories {
+  maven(url = "https://jitpack.io")
+}
+```
 
-> [MaterialAlertDialogProgressSmall](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgressSmall)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgressSmall#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogProgressSmall#attributes)
+- Step 2. Add the dependency
 
-> [MaterialAlertDialogSignIn](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogSignIn)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogSignIn#usage)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogSignIn#attributes)
+```kotlin
+dependencies {
+  implementation("com.github.leodan11:MaterialAlertDialog:${latest_version}")
+}
+```
 
-> [MaterialAlertDialogVerificationCode](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogVerificationCode)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogVerificationCode#usage)
-* [Type Extras](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogVerificationCode#type-extras)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/MaterialAlertDialogVerificationCode#attributes)
+#### Moven
 
-> [ProgressMaterialDialog](https://github.com/leodan11/MaterialAlertDialog/wiki/ProgressMaterialDialog)
-* [Usage](https://github.com/leodan11/MaterialAlertDialog/wiki/ProgressMaterialDialog#usage)
-* [Type Style](https://github.com/leodan11/MaterialAlertDialog/wiki/ProgressMaterialDialog#type-style)
-* [Attributes](https://github.com/leodan11/MaterialAlertDialog/wiki/ProgressMaterialDialog#attributes)
+- Step 1. Add the JitPack repository
+
+```xml
+  <repositories>
+    <repository>
+      <id>jitpack.io</id>
+      <url>https://jitpack.io</url>
+    </repository>
+  </repositories>
+```
+
+- Step 2. Add the dependency
+
+```xml
+  <dependency>
+    <groupId>com.github.leodan11</groupId>
+      <artifactId>MaterialAlertDialog</artifactId>
+      <version>latest_version</version>
+   </dependency>
+```
