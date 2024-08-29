@@ -1,4 +1,4 @@
-Create and display a dialog box with elements centered on the dialog container.
+Create and display a dialog box that directs us to the application settings.
 
 # Usage
 
@@ -25,9 +25,11 @@ SettingsAlertDialog offers several attributes for a deeper view configuration, t
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder | Creates a builder for an alert dialog that uses the default alert dialog theme | `Context` | N/A  | `Builder()` |
-| Icon | Set the drawable resource to be used in the icon | `Int`  | N/A  | `setIcon()` |
-| Title | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
-| Message | Sets the message to display | `String`, `Int` | N/A  | `setMessage()`  |
+| Icon | Set the drawable resource to be used in the icon | `Int`  | `R.mipmap.ic_launcher_round`  | `setIcon()` |
+| Title | Set the title displayed  | `String`, `Int`  | `R.string.text_value_title_settings_dialog`  | `setTitle()`  |
+| Message | Sets the message to display | `String`, `Int` | `R.string.text_value_rationale_ask_again`  | `setMessage()`  |
+| Launch | Set launcher for intent | `ActivityResultLauncher<Intent>` | N/A  | `setLaunch()`  |
+| OpenOnNewTask  | Sets whether the intent will open in a new task  | `Boolean`  | `false`  | `setOpenOnNewTask()`  |
 | Cancelable | Sets whether the dialog is cancelable or not | `Boolean` | `true` | `setCancelable()` |
 | PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setPositiveButton()` |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNeutralButton()` |
