@@ -2,7 +2,7 @@ Create and display an iOS-style progress dialog.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_progress_dialog.gif)
+<img alt="IOS AlertDialogProgress" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_progress_dialog.gif" width="200" height="400">
 
 
 In code:
