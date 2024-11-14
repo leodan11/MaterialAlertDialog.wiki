@@ -2,7 +2,7 @@ Create and display a dialog box with the basic elements of a login page in the d
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_sign_in.jpg)
+<img alt="MaterialAlertDialogSignIn" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_sign_in.png" width="200" height="400">
 
 
 In code:
