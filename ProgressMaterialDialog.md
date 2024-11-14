@@ -2,7 +2,7 @@ Create and display a dialog box with circular progress in the dialog container.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_progress_material_dialog.gif)
+<img alt="ProgressMaterialDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_progress_material_dialog.gif" width="200" height="400">
 
 
 In code:
