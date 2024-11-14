@@ -2,7 +2,7 @@ Create and display an iOS-style alert dialog.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_alert_dialog.jpg)
+<img alt="IOS AlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_alert_dialog.jpg" width="200" height="400">
 
 
 In code:
@@ -12,8 +12,18 @@ IOSAlertDialog.Builder(context)
                     .setTitle("Lorem Ipsum")
                     .setMessage("What is Lorem Ipsum?")
                     .setCancelable(false)
-                    .setPositiveButton(null) { dialog, _ -> dialog?.dismiss() }
-                    .setNegativeButton(null) { dialog, _ -> dialog?.dismiss() }
+                    .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener {
+                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
+                            dialog?.dismiss()
+                        }
+
+                    })
+                    .setNegativeButton(null, object : MaterialDialogInterface.OnClickListener {
+                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
+                            dialog?.dismiss()
+                        }
+
+                    })
                     .create()
                     .show()
 ```
