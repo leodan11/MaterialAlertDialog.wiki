@@ -2,7 +2,8 @@ Create and display a progress dialog with a vector animated as loader.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress.gif)
+<img alt="MaterialAlertDialogProgress" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress.gif" width="200" height="400">
+
 
 
 In code:
