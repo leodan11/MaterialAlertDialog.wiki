@@ -2,7 +2,7 @@ Create and display a code validation dialog box with 6-digit net value, and you 
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_verification_code.jpg)
+<img alt="MaterialAlertDialogVerificationCode" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_verification_code.png" width="200" height="400">
 
 
 In code:
