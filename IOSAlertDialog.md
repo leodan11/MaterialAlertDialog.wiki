@@ -2,7 +2,7 @@ Create and display an iOS-style alert dialog.
 
 # Usage
 
-<img alt="IOS AlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_alert_dialog.jpg" width="200" height="400">
+<img alt="IOS AlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_IOS_alert_dialog.png" width="200" height="400">
 
 
 In code:
