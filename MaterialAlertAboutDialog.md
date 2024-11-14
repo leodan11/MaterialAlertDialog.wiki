@@ -2,7 +2,7 @@ Create and display a dialog box with information about.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_about_material_dialog.jpg)
+<img alt="MaterialAlertAboutDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_about_material_dialog.png" width="200" height="400">
 
 
 In code:
@@ -14,7 +14,11 @@ AboutMaterialDialog.Builder(context)
                     .setApplicationVersion("Lorem Ipsum")
                     .setApplicationLegalese("What is Lorem Ipsum?")
                     .setCancelable(false)
-                    .setPositiveButton(null) { dialog, _ -> dialog?.dismiss() }
+                    .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener {
+                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
+                            dialog?.dismiss()
+                        }
+                    })
                     .create()
                     .show()
 ```
