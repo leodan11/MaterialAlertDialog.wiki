@@ -2,7 +2,7 @@ Create and display a dialog box with the basics of entering data.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_input.jpg)
+<img alt="MaterialAlertDialogInput" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_input.png" width="200" height="400">
 
 
 In code:
