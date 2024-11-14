@@ -2,14 +2,14 @@ Create and display a progress dialog with an animated vector as the loader. With
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress_small.gif)
+<img alt="ProgressAlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress_small.gif" width="200" height="400">
 
 
 In code:
 
 ```kotlin
 ProgressAlertDialog.Builder(context)
-                .setMessage(null)
+                .setMessage(com.github.leodan11.alertdialog.R.string.text_value_charging_please)
                 .create()
                 .show()
 ```
@@ -25,7 +25,7 @@ ProgressAlertDialog offers several attributes for a deeper view configuration, t
 | Icon  |  Set the animated drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_baseline_animated_morphing_animals`  | `setIcon()`  |
 | Animated Vector  | Set for the animated vector to start its animation  | `Boolean`  | `true`  | `setAnimatedVectorDrawable()`  |
 | Animated Vector Loop  | Set animated vector loop  | `Boolean`  | `false`  | `setLoopAnimatedVectorDrawable()`  |
-| Message  | Sets the message to display  | `null`, `String`, `Int`  | N/A  | `setMessage()`  |
+| Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | create  | Creates an MaterialAlertDialogProgressSmall with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
