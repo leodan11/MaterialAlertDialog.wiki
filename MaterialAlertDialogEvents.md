@@ -2,7 +2,7 @@ Create and display a dialog box to notify if actions taken have positive or nega
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_events_type_custom.jpg)
+<img alt="MaterialAlertDialogEvents" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_events_type_custom.png" width="200" height="400">
 
 
 In code:
@@ -17,17 +17,17 @@ MaterialAlertDialogEvents.Builder(context)
                 .setCancelable(false)
                 .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener{
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
+                        dialog?.dismiss()
                     }
                  })
                 .setNeutralButton(null, object : MaterialDialogInterface.OnClickListener{
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
+                        dialog?.dismiss()
                     }
                  })
                 .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener{
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
+                        dialog?.dismiss()
                     }
                  })
                 .create()
@@ -38,12 +38,15 @@ MaterialAlertDialogEvents.Builder(context)
 There are different types you can use.
 
 1. `AlertDialog.State.CUSTOM` Shows the icon without predefined elements. Configure it to your style.
-2. `AlertDialog.State.ERROR` Shows the half triangle in red with an error icon.
-3. `AlertDialog.State.HELP` Displays the half triangle in secondaryColor with a help icon.
-4. `AlertDialog.State.INFORMATION` Displays the half triangle in primaryColor with an information icon.
-5. `AlertDialog.State.SUCCESS` Shows the half triangle in green with a check icon.
-6. `AlertDialog.State.WARNING` Shows the half triangle in yellow with a warning icon.
-7. `AlertDialog.State.WITHOUT_INTERNET` Shows the half triangle in orange with a wifi alert icon.
+2. `AlertDialog.State.DELETE` Shows the half triangle in blue with an delete icon.
+3. `AlertDialog.State.ERROR` Shows the half triangle in red with an error icon.
+4. `AlertDialog.State.HELP` Displays the half triangle in secondaryColor with a help icon.
+5. `AlertDialog.State.INFORMATION` Displays the half triangle in primaryColor with an information icon.
+6. `AlertDialog.State.SUCCESS` Shows the half triangle in green with a check icon.
+7. `AlertDialog.State.WARNING` Shows the half triangle in yellow with a warning icon.
+8. `AlertDialog.State.WITHOUT_INTERNET` Shows the half triangle in orange with a cloud icon.
+9. `AlertDialog.State.WITHOUT_INTERNET_MOBILE` Shows the half triangle in orange with a mobile alert icon.
+10. `AlertDialog.State.WITHOUT_INTERNET_WIFI` Shows the half triangle in orange with a wifi alert icon.
 
 
 # Attributes
