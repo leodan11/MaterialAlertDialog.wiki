@@ -2,17 +2,32 @@ Create and display a dialog box that directs us to the application settings.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_settings_alert_dialog.jpg)
+<img alt="SettingsAlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_settings_alert_dialog.png" width="200" height="400">
 
 
 In code:
 
 ```kotlin
+
+private val launchSettings = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        Toast.makeText(this, "Settings activity closed", Toast.LENGTH_SHORT).show()
+}
+
+...
+
 SettingsAlertDialog.Builder(this@MainActivity)
                     .setLaunch(launchSettings)
                     .setCancelable(false)
-                    .setPositiveButton { dialog, _ -> dialog.dismiss() }
-                    .setNegativeButton { dialog, _ -> dialog.dismiss() }
+                    .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener {
+                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
+                            dialog?.dismiss()
+                        }
+                    })
+                    .setNegativeButton(null, object : MaterialDialogInterface.OnClickListener {
+                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
+                            dialog?.dismiss()
+                        }
+                    })
                     .create()
                     .show()
 ```
