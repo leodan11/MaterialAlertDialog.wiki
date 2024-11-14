@@ -2,7 +2,7 @@ Create and display a dialog box with elements centered on the dialog container.
 
 # Usage
 
-![](https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_centered.jpg)
+<img alt="MaterialAlertDialogCentered" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_centered.png" width="200" height="400">
 
 
 In code:
@@ -15,7 +15,7 @@ MaterialAlertDialogCentered.Builder(context)
                 .setCancelable(false)
                 .setPositiveButton(null, R.drawable.ic_resource, object: MaterialDialogInterface.OnClickListener {
                     override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
-                        TODO("Not yet implemented")
+                        dialog?.dismiss()
                     }
                 })
                 .create()
