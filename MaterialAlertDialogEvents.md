@@ -59,6 +59,7 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 | Icon  | Set the drawable resource to be used in the icon  | `Int`  | `R.mipmap.ic_launcher_round`  | `setIcon()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int` or `rgb(R,G,B)`  | N/A  | `setBackgroundColorSpan()`  |
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
+| MessageSpanLengthMax  |  Set the maximum number of letters  | `Int`  | `200`  | `setMessageSpanLengthMax()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
 | Type  | Set material dialog type  | `AlertDialog.State`  | `AlertDialog.State.CUSTOM`  | `setType()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
