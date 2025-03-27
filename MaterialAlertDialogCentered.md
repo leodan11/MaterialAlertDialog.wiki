@@ -8,18 +8,18 @@ Create and display a dialog box with elements centered on the dialog container.
 In code:
 
 ```kotlin
-MaterialAlertDialogCentered.Builder(context)
-                .setIcon(R.drawable.ic_resource)
-                .setTitle("Lorem Ipsum")
-                .setMessage("What is Lorem Ipsum?")
-                .setCancelable(false)
-                .setPositiveButton(null, R.drawable.ic_resource, object: MaterialDialogInterface.OnClickListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?, ) {
-                        dialog?.dismiss()
-                    }
-                })
-                .create()
-                .show()
+MaterialAlertDialogCentered.Builder(applicationContext)
+            .setIcon(R.drawable.ic_resource)
+            .setTitle("Lorem Ipsum")
+            .setMessage("What is Lorem Ipsum?")
+            .setCancelable(false)
+            .setPositiveButton(ButtonIconAlert(R.drawable.ic_resource), object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 
@@ -37,6 +37,7 @@ MaterialAlertDialogCentered offers several attributes for a deeper view configur
 | Icon Background Tint  | Set background tint for icon | `IntRes`  | N/A  | `setIconBackgroundTintRes()` |
 | Title | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message | Sets the message to display | `String`, `Int` | N/A  | `setMessage()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable | Sets whether the dialog is cancelable or not | `Boolean` | `true` | `setCancelable()` |
 | PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setPositiveButton()` |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNeutralButton()` |
