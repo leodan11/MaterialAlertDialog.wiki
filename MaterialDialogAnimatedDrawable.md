@@ -20,7 +20,7 @@ MaterialDialogAnimatedDrawable.Builder(applicationContext)
 MaterialDialogAnimatedDrawable offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|---|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
 | Icon  |  Set the animated drawable resource to be used in the icon  | `Int`  | `R.drawable.ic_baseline_animated_morphing_animals`  | `setIcon()`  |
 | Animated Vector  | Set for the animated vector to start its animation  | `Boolean`  | `true`  | `setAnimatedVectorDrawable()`  |
