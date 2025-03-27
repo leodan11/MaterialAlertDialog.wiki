@@ -8,24 +8,21 @@ Create and display an iOS-style alert dialog.
 In code:
 
 ```kotlin
-IOSAlertDialog.Builder(context)
-                    .setTitle("Lorem Ipsum")
-                    .setMessage("What is Lorem Ipsum?")
-                    .setCancelable(false)
-                    .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener {
-                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
-                            dialog?.dismiss()
-                        }
-
-                    })
-                    .setNegativeButton(null, object : MaterialDialogInterface.OnClickListener {
-                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
-                            dialog?.dismiss()
-                        }
-
-                    })
-                    .create()
-                    .show()
+IOSAlertDialog.Builder(applicationContext)
+            .setTitle("Lorem Ipsum")
+            .setMessage("What is Lorem Ipsum?")
+            .setPositiveButton(object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .setNegativeButton(object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 
@@ -39,6 +36,7 @@ IOSAlertDialog offers several attributes for a deeper view configuration, the fo
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | OrientationButton  | Sets orientation button  | `IOSDialog.Orientation`  | `IOSDialog.Orientation.HORIZONTAL`  | `setOrientationButton()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
