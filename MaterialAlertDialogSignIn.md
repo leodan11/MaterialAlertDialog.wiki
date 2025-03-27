@@ -8,23 +8,22 @@ Create and display a dialog box with the basic elements of a login page in the d
 In code:
 
 ```kotlin
-MaterialAlertDialogSignIn.Builder(context)
-                .setIcon(R.drawable.ic_baseline_light_mode)
-                .setTitle("Lorem Ipsum")
-                .setCancelable(false)
-                .setPositiveButton(null, object : MaterialDialogInterface.OnClickSignInListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, username: String?, password: String?) {
-                        TODO("Not yet implemented")
-                    }
-
-                 })
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
-                    }
-                 })
-                .create()
-                .show()
+MaterialAlertDialogSignIn.Builder(applicationContext)
+            .setIcon(R.drawable.ic_resource)
+            .setTitle("Lorem Ipsum")
+            .setCancelable(false)
+            .setPositiveButton(object : DialogAlertInterface.OnClickSignInListener {
+                override fun onClick(dialog: DialogAlertInterface, username: String, password: String) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .setNegativeButton(ButtonIconAlert(R.drawable.ic_resource), object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 
@@ -41,6 +40,9 @@ MaterialAlertDialogSignIn offers several attributes for a deeper view configurat
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
+| Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | N/A  | `setBoxCornerRadius()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogSignIn with the arguments supplied to this builder  | -  | -  | `create()`  |
