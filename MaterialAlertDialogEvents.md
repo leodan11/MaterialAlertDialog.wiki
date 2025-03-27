@@ -61,6 +61,7 @@ MaterialAlertDialogEvents offers several attributes for a deeper view configurat
 | BackgroundColorSpan  | Set the color of the circle at the beginning of the dialog  | `Int`  | N/A  | `setBackgroundColorSpanRes()`  |
 | MessageSpanLengthMax  |  Set the maximum number of letters  | `Int`  | `200`  | `setMessageSpanLengthMax()`  |
 | DetailsScrollHeightSpan  |  Set the maximum scroll size  | `Int`  | `400`  | `setDetailsScrollHeightSpan()`  |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | Type  | Set material dialog type  | `Alert.State`  | `Alert.State.CUSTOM`  | `setType()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
