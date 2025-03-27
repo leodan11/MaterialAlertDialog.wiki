@@ -39,13 +39,15 @@ AboutAlertDialog offers several attributes for a deeper view configuration, the 
 | Title  | Set the application name displayed  | `String`, `Int`  | N/A  | `setApplicationName()`  |
 | Message  | Sets the version to display  | `String`, `Int`  | N/A  | `setApplicationVersion()`  |
 | Span  | Sets the legalese to display  | `String`, `Int`  | N/A  | `setApplicationLegalese()`  |
-| Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setApplicationDetails()`  |
+| Max Span  | Set the maximum length text legalese | `String`, `Int`  | N/A  | `setMaxLength()`  |
+| Details  | Sets the details to display  | `Int`  | N/A  | `setApplicationDetails()`  |
+| Max Details  | Set the maximum length text details | `Int`  | N/A  | `setMaxLengthDetails()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
-| PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
-| NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
-| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
+| PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `String` or `Int`  | N/A  | `setPositiveButton()`  |
+| NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `String` or `Int`  | N/A  | `setNeutralButton()`  |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an AboutAlertDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
