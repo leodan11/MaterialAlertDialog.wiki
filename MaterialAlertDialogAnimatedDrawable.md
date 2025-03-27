@@ -34,7 +34,7 @@ MaterialAlertDialogAnimatedDrawable offers several attributes for a deeper view 
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Timeout | Sets the timeout  | `Long`  | N/A  | `setTimeout()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
-| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogAnimatedDrawable with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
