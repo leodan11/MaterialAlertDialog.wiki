@@ -8,16 +8,18 @@ Create and display a dialog box with the basics of entering data.
 In code:
 
 ```kotlin
-MaterialAlertDialogInput.Builder(context)
-                    .setIcon(R.drawable.ic_baseline_light_mode)
-                    .setTitle("Lorem Ipsum")
-                    .setMessage("What is Lorem Ipsum?")
-                    .setCancelable(false)
-                    .setPositiveButton(null, R.drawable.ic_baseline_close) { dialog, contentValue ->
-                        TODO("Not yet implemented")
-                    }
-                    .create()
-                    .show()
+MaterialAlertDialogInput.Builder(applicationContext)
+            .setIcon(R.drawable.ic_resource)
+            .setTitle("Lorem Ipsum")
+            .setMessage("What is Lorem Ipsum?")
+            .setCancelable(false)
+            .setPositiveButton(ButtonIconAlert(R.drawable.ic_resource), object : DialogAlertInterface.OnClickInputListener {
+                override fun onClick(dialog: DialogAlertInterface, content: String) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 # Mask
@@ -47,6 +49,7 @@ MaterialAlertDialogInput offers several attributes for a deeper view configurati
 | Title  | Set the title displayed  | `String`, `Int`  | N/A | `setTitle()` |
 | Message  | Sets the message to display | `String`, `Int` | N/A | `setMessage()` |
 | MaskedFormatter | Set masked formatter | `String`  | N/A | `setMaskedFormatter()` |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | CounterMaxLength  | Set counter-max length | `Int`  | N/A | `setCounterMaxLength()` |
 | StartIcon  | Set an icon at the start  | `(@DrawableRes, String, listener?)`  | N/A  | `setStartIconLayoutInput()` |
 | EndIcon  | Set an icon at the end  | `(@DrawableRes, String, listener?)`  | N/A  | `setEndIconLayoutInput()` |
@@ -54,9 +57,10 @@ MaterialAlertDialogInput offers several attributes for a deeper view configurati
 | HelperText  | Set input helper text | N/A | `String`, `Int` | `setInputError()` |
 | ErrorText  | Set input error | N/A | `String`, `Int` | `setInputHelperText()` |
 | DefaultText  | Set input default value | N/A | `String` | `setInputDefaultValue()` |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()` |
-| PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `null`, `String` or `Int` | N/A | `setPositiveButton()` |
-| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed | `null`, `String` or `Int` | N/A | `setNegativeButton()` |
+| PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `String` or `Int` | N/A | `setPositiveButton()` |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed | `String` or `Int` | N/A | `setNegativeButton()` |
 | create  | Creates an MaterialAlertDialogInput with the arguments supplied to this builder | -  | - | `create()` |
 | show  | Start the dialog and display it on screen  | -  | - | `show()` |
 
