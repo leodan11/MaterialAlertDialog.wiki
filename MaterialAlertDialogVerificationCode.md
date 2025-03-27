@@ -8,23 +8,23 @@ Create and display a code validation dialog box with 6-digit net value, and you 
 In code:
 
 ```kotlin
- MaterialAlertDialogVerificationCode.Builder(context)
-                .setIcon(R.drawable.ic_baseline_light_mode)
-                .setTitle("Lorem Ipsum")
-                .setMessage("What is Lorem Ipsum?")
-                .setCancelable(false)
-                .setPositiveButton(null, object : MaterialDialogInterface.OnClickVerificationCodeListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, code: String?, reason: String?, numberDecimal: Double?, valuePercentage: Double?) {
-                        TODO("Not yet implemented")
-                    }
-                 })
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
-                    }
-                 })
-                .create()
-                .show()
+MaterialAlertDialogVerificationCode.Builder(applicationContext)
+            .setIcon(R.drawable.ic_resource)
+            .setTitle("Lorem Ipsum")
+            .setMessage("What is Lorem Ipsum?")
+            .setCancelable(false)
+            .setPositiveButton(object : DialogAlertInterface.OnClickVerificationCodeListener {
+                override fun onClick(dialog: DialogAlertInterface, code: String, reason: String?, firstInput: String?, secondInput: String?) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .setNegativeButton(ButtonIconAlert(R.drawable.ic_resource), object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 # Type Extras
@@ -32,10 +32,6 @@ In code:
 2 additional entries can be added to the dialog. Which are specified below
 
 [InputCodeExtra](https://github.com/leodan11/MaterialAlertDialog/blob/master/AlertDialog/src/main/java/com/github/leodan11/alertdialog/io/models/InputCodeExtra.kt)
-
-* `AlertDialog.Input.DECIMAL_NUMBER` Prompt the user for a value to perform any numerical calculation.
-
-* `AlertDialog.Input.PERCENTAGE` Prompt the user for a value to perform percentage calculations.
 
 
 # Attributes
@@ -52,7 +48,9 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | NeedReason  | Specify the reason for the action  | `Boolean`  | `true`  | `setNeedReason()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
-| Inputs  | Set other verification actions 2 maximum  | `List<InputCodeExtra>`  | N/A  | `setInputs()`  |
+| Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | `10f`  | `setBoxCornerRadius()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
 | create  | Creates an MaterialAlertDialogVerificationCode with the arguments supplied to this builder  | -  | -  | `create()`  |
