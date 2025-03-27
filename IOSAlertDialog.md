@@ -31,7 +31,7 @@ IOSAlertDialog.Builder(applicationContext)
 IOSAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
-|:---:|:---:|:---:|:---:|:---:|
+|---|---|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
