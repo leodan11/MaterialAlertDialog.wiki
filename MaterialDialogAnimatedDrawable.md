@@ -27,6 +27,7 @@ MaterialDialogAnimatedDrawable offers several attributes for a deeper view confi
 | Animated Vector Loop  | Set animated vector loop  | `Boolean`  | `false`  | `setLoopAnimatedVectorDrawable()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
+| Timeout | Sets the timeout  | `Long`  | N/A  | `setTimeout()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | MessageTextSize  | Sets text size message to display  | `float`  | N/A  | `setMessageTextSize()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
