@@ -57,6 +57,7 @@ MaterialAlertDialogInput offers several attributes for a deeper view configurati
 | HelperText  | Set input helper text | N/A | `String`, `Int` | `setInputError()` |
 | ErrorText  | Set input error | N/A | `String`, `Int` | `setInputHelperText()` |
 | DefaultText  | Set input default value | N/A | `String` | `setInputDefaultValue()` |
+| Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | N/A  | `setBoxCornerRadius()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()` |
 | PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `String` or `Int` | N/A | `setPositiveButton()` |
