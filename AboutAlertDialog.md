@@ -2,31 +2,31 @@ Create and display a dialog box with information about.
 
 # Usage
 
-<img alt="MaterialAlertAboutDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_about_material_dialog.png" width="200" height="400">
+<img alt="AboutAlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_about_material_dialog.png" width="200" height="400">
 
 
 In code:
 
 ```kotlin
-AboutMaterialDialog.Builder(context)
-                    .setApplicationIcon(R.mipmap.ic_launcher_round)
-                    .setApplicationName(R.string.app_name)
-                    .setApplicationVersion("Lorem Ipsum")
-                    .setApplicationLegalese("What is Lorem Ipsum?")
-                    .setCancelable(false)
-                    .setPositiveButton(null, object : MaterialDialogInterface.OnClickListener {
-                        override fun onClick(dialog: MaterialDialogInterface?, whichButton: AlertDialog.UI?) {
-                            dialog?.dismiss()
-                        }
-                    })
-                    .create()
-                    .show()
+AboutAlertDialog.Builder(applicationContext)
+            .setApplicationIcon(R.mipmap.ic_launcher_round)
+            .setApplicationName(R.string.app_name)
+            .setApplicationVersion("Lorem Ipsum")
+            .setApplicationLegalese("What is Lorem Ipsum?")
+            .setCancelable(false)
+            .setPositiveButton(object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 
 # Attributes
 
-AboutMaterialDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+AboutAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |---|---|:---:|:---:|:---:|
@@ -40,12 +40,13 @@ AboutMaterialDialog offers several attributes for a deeper view configuration, t
 | Message  | Sets the version to display  | `String`, `Int`  | N/A  | `setApplicationVersion()`  |
 | Span  | Sets the legalese to display  | `String`, `Int`  | N/A  | `setApplicationLegalese()`  |
 | Details  | Sets the details to display  | `String`, `Int`  | N/A  | `setApplicationDetails()`  |
-| Count Down Timer | Set a countdown on one of the buttons | `(AlertDialog.UI, Long)`  | N/A  | `setCountDownTimer()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNeutralButton()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an AboutMaterialDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an AboutAlertDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
