@@ -39,6 +39,7 @@ MaterialAlertDialogCentered offers several attributes for a deeper view configur
 | Message | Sets the message to display | `String`, `Int` | N/A  | `setMessage()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable | Sets whether the dialog is cancelable or not | `Boolean` | `true` | `setCancelable()` |
+| Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | PositiveButton | Set a listener to be invoked when the positive button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setPositiveButton()` |
 | NeutralButton  | Set a listener to be invoked when the neutral button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNeutralButton()` |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed | `null`, `String` or `Int` | N/A  | `setNegativeButton()` |
