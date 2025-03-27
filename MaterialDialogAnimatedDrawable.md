@@ -17,7 +17,7 @@ MaterialDialogAnimatedDrawable.Builder(applicationContext)
 
 # Attributes
 
-ProgressAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+MaterialDialogAnimatedDrawable offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
@@ -30,7 +30,7 @@ ProgressAlertDialog offers several attributes for a deeper view configuration, t
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | MessageTextSize  | Sets text size message to display  | `float`  | N/A  | `setMessageTextSize()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
-| create  | Creates an MaterialAlertDialogProgressSmall with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an MaterialDialogAnimatedDrawable with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
