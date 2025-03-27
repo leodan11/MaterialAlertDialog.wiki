@@ -2,34 +2,34 @@ Create and display a dialog box with circular progress in the dialog container.
 
 # Usage
 
-<img alt="ProgressMaterialDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_progress_material_dialog.gif" width="200" height="400">
+<img alt="ProgressAlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_progress_material_dialog.gif" width="200" height="400">
 
 
 In code:
 
 ```kotlin
-ProgressMaterialDialog.Builder(context)
-                .setIcon(R.drawable.ic_baseline_light_mode)
-                .setTitle("Lorem Ipsum")
-                .setMessage("What is Lorem Ipsum?")
-                .setIndeterminable(true)
-                .setCancelable(false)
-                .setNegativeButton(null,  R.drawable.ic_resource, object : MaterialDialogInterface.OnClickListener {
-                    override fun onClick(dialog: MaterialDialogInterface?, whichButton: MaterialAlertDialog.UI?) {
-                        TODO("Not yet implemented")
-                    }
-                 })
-                .create()
-                .show()
+ProgressAlertDialog.Builder(applicationContext)
+            .setIcon(R.drawable.ic_resource)
+            .setTitle("Lorem Ipsum")
+            .setMessage("What is Lorem Ipsum?")
+            .setIndeterminable(true)
+            .setCancelable(false)
+            .setNegativeButton(ButtonIconAlert(R.drawable.ic_resource), object : DialogAlertInterface.OnClickListener {
+                override fun onClick(dialog: DialogAlertInterface, whichButton: DialogAlertInterface.UI) {
+                    TODO("Not yet implemented")
+                }
+            })
+            .create()
+            .show()
 ```
 
 # Type Style
 
 2 additional entries can be added to the dialog. Which are specified below
 
-* `AlertDialog.Progress.CIRCULAR` Show progress in a circular way.
+* `Alert.Progress.CIRCULAR` Show progress in a circular way.
 
-* `AlertDialog.Progress.LINEAR` Show progress linearly.
+* `Alert.Progress.LINEAR` Show progress linearly.
 
 
 # Attributes
@@ -45,11 +45,13 @@ ProgressMaterialDialog offers several attributes for a deeper view configuration
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Details  | Sets the details to display. Only Linear  | `String`, `Int`  | N/A  | `setDetailsLinearProgress()`  |
-| StyleProgress  | Set style progress  | `AlertDialog.Progress`  | `AlertDialog.Progress.CIRCULAR`  | `setStyleProgress()`  |
+| StyleProgress  | Set style progress  | `Alert.Progress`  | `Alert.Progress.CIRCULAR`  | `setStyleProgress()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | Boolean  | true  | `setCancelable()`  |
 | Indeterminable  | Set whether progress will be indeterminate  | Boolean  | false  | `setIndeterminable()`  |
-| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an ProgressMaterialDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
+| Max  | Set the maximum allowed progress value  | `Int` | `100`  | `setMax()`  |
+| NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `String` or `Int`  | N/A  | `setNegativeButton()`  |
+| create  | Creates an ProgressAlertDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
