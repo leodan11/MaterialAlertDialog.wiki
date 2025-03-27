@@ -8,7 +8,7 @@ Create and display an Lottie animation dialog. See [Lottie](https://lottiefiles.
 In code:
 
 ```kotlin
-LottieAlertDialog.Builder(context)
+LottieAlertDialog.Builder(applicationContext)
                     .setAnimation(R.raw.animation_welcome) //Required or setAnimationFromUrl(url)
                     .setCancelable(false)
                     .setTimeout(10000) //Required if cancelable = false
@@ -28,6 +28,7 @@ LottieAlertDialog offers several attributes for a deeper view configuration, the
 | Animation | Sets the animation url  | `String`  | N/A  | `setAnimationFromUrl()`  |
 | Repeat | Sets the animation repeat count  | `Int`  | N/A  | `setAnimationRepeatCount()`  |
 | Speed | Sets the animation speed  | `Float`  | N/A  | `setAnimationSpeed()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | LayoutParams | Sets the layout params  | `Int`  | N/A  | `setLayoutParams()`  |
 | Timeout | Sets the timeout  | `Long`  | N/A  | `setTimeout()`  |
