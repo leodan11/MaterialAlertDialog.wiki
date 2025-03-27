@@ -8,7 +8,7 @@ Create and display an iOS-style progress dialog.
 In code:
 
 ```kotlin
-IOSProgressDialog.Builder(context)
+IOSProgressDialog.Builder(applicationContext)
                     .setMessage("What is Lorem Ipsum?")
                     .create()
                     .show()
@@ -24,6 +24,7 @@ IOSProgressDialog offers several attributes for a deeper view configuration, the
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
+| Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | create  | Creates an IOSProgressDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
