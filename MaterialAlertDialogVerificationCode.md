@@ -54,6 +54,8 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Code Text Mask | Set input code mask  | `String`  | `DEFAULT_MASKED`  | `setInputCodeMask()`  |
 | Code Text Visible | Sets whether text input code is visible or not  | `Boolean`  | `true`  | `setInputCodeTextVisible()`  |
 | Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | `10f`  | `setBoxCornerRadius()`  |
+| First Input | Add input text | `InputCodeExtra`  | N/A  | `setInputFirstExtra()`  |
+| Second Input | Add input text | `InputCodeExtra`  | N/A  | `setInputSecondExtra()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
 | PositiveButton  | Set a listener to be invoked when the positive button of the dialog is pressed  | `null`, `String` or `Int`  | N/A  | `setPositiveButton()`  |
