@@ -1,4 +1,4 @@
-Create and display a code validation dialog box with 6-digit net value, and you can add additional information.
+Create and display a code validation dialog box with n-digit, and you can add additional information.
 
 # Usage
 
@@ -29,7 +29,9 @@ MaterialAlertDialogVerificationCode.Builder(applicationContext)
 
 # Type Extras
 
-2 additional entries can be added to the dialog. Which are specified below
+* `DEFAULT_MASKED` values is `[A-Z0-9]*`. Only allow capital letters and numbers
+
+* 2 additional entries can be added to the dialog. Which are specified below
 
 [InputCodeExtra](https://github.com/leodan11/MaterialAlertDialog/blob/master/AlertDialog/src/main/java/com/github/leodan11/alertdialog/io/models/InputCodeExtra.kt)
 
@@ -48,6 +50,9 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | NeedReason  | Specify the reason for the action  | `Boolean`  | `true`  | `setNeedReason()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
+| Code Text Length | Set input code length  | `Int`  | `4`  | `setInputCodeLength()`  |
+| Code Text Mask | Set input code mask  | `String`  | `DEFAULT_MASKED`  | `setInputCodeMask()`  |
+| Code Text Visible | Sets whether text input code is visible or not  | `Boolean`  | `true`  | `setInputCodeTextVisible()`  |
 | Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | `10f`  | `setBoxCornerRadius()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
