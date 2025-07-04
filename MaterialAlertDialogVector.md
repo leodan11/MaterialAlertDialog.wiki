@@ -2,13 +2,13 @@ Create and display a progress dialog with an animated vector as the loader. With
 
 # Usage
 
-<img alt="MaterialDialogAnimatedDrawable" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress_small.gif" width="200" height="400">
+<img alt="MaterialAlertDialogVector" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress_small.gif" width="200" height="400" />
 
 
 In code:
 
 ```kotlin
-MaterialDialogAnimatedDrawable.Builder(applicationContext)
+MaterialAlertDialogVector.Builder(applicationContext)
             .setMessage(R.string.label_text_charging_please)
             .create()
             .show()
@@ -17,7 +17,7 @@ MaterialDialogAnimatedDrawable.Builder(applicationContext)
 
 # Attributes
 
-MaterialDialogAnimatedDrawable offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+MaterialAlertDialogVector offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|---|:---:|:---:|:---:|
@@ -31,7 +31,7 @@ MaterialDialogAnimatedDrawable offers several attributes for a deeper view confi
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | MessageTextSize  | Sets text size message to display  | `float`  | N/A  | `setMessageTextSize()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
-| create  | Creates an MaterialDialogAnimatedDrawable with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an MaterialAlertDialogVector with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
