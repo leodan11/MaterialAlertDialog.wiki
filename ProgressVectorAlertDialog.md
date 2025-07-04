@@ -2,14 +2,14 @@ Create and display a progress dialog with a vector animated as loader.
 
 # Usage
 
-<img alt="MaterialAlertDialogAnimatedDrawable" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress.gif" width="200" height="400">
+<img alt="ProgressVectorAlertDialog" src="https://github.com/leodan11/MaterialAlertDialog/blob/master/art/bitmap_material_alert_dialog_progress.gif" width="200" height="400">
 
 
 
 In code:
 
 ```kotlin
-MaterialAlertDialogAnimatedDrawable.Builder(applicationContext)
+ProgressVectorAlertDialog.Builder(applicationContext)
             .setTitle("Lorem Ipsum")
             .setMessage("What is Lorem Ipsum?")
             .create()
@@ -19,7 +19,7 @@ MaterialAlertDialogAnimatedDrawable.Builder(applicationContext)
 
 # Attributes
 
-MaterialAlertDialogAnimatedDrawable offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
+ProgressVectorAlertDialog offers several attributes for a deeper view configuration, the following table shows all these options and their default value.
 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
@@ -35,7 +35,7 @@ MaterialAlertDialogAnimatedDrawable offers several attributes for a deeper view 
 | Timeout | Sets the timeout  | `Long`  | N/A  | `setTimeout()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `true`  | `setCancelable()`  |
 | NegativeButton  | Set a listener to be invoked when the negative button of the dialog is pressed  | `String` or `Int`  | N/A  | `setNegativeButton()`  |
-| create  | Creates an MaterialAlertDialogAnimatedDrawable with the arguments supplied to this builder  | -  | -  | `create()`  |
+| create  | Creates an ProgressVectorAlertDialog with the arguments supplied to this builder  | -  | -  | `create()`  |
 | show  | Start the dialog and display it on screen  | -  | -  | `show()`  |
 
 
