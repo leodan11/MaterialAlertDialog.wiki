@@ -12,7 +12,6 @@ MaterialAlertDialogSignIn.Builder(applicationContext)
             .setIcon(R.drawable.ic_resource)
             .setTitle("Lorem Ipsum")
             .setCancelable(false)
-            .setMessageOTP("Enter code below")
             .setPositiveButton(object : DialogAlertInterface.OnClickSignInListener {
                 override fun onClick(dialog: DialogAlertInterface, username: String, password: String) {
                     TODO("Not yet implemented")
@@ -35,12 +34,13 @@ MaterialAlertDialogSignIn offers several attributes for a deeper view configurat
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
-| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | N/A   | `setIcon()`  |
+| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | `R.mipmap.ic_launcher_round` | `setIcon()`  |
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`   | N/A  | `setIconTintColor()`  |
 | Icon Tint Color  | Set background tint for icon  | `IntRes` | N/A  | `setIconTintColorRes()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
+| Show Icon | Sets whether the dialog icon should be displayed  | `Boolean`  | `true`  | `setShowIcon()`  |
 | Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | N/A  | `setBoxCornerRadius()`  |
 | Gravity  | Set gravity of the dialog  | `Int` [`android.view.Gravity`] | N/A  | `setGravity()`  |
 | Count Down Timer | Set a countdown on one of the buttons | `(DialogAlertInterface.UI, Long)`  | N/A  | `setCountDownTimer()`  |
