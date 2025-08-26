@@ -12,7 +12,7 @@ MaterialAlertDialogVerificationCode.Builder(applicationContext)
             .setIcon(R.drawable.ic_resource)
             .setTitle("Lorem Ipsum")
             .setMessage("What is Lorem Ipsum?")
-            .setMessageOTP("Enter code below")
+            .setMessageOTP("Ingrese el código continuación")
             .setCancelable(false)
             .setPositiveButton(object : DialogAlertInterface.OnClickVerificationCodeListener {
                 override fun onClick(dialog: DialogAlertInterface, code: String, reason: String?, firstInput: String?, secondInput: String?) {
@@ -44,16 +44,19 @@ MaterialAlertDialogVerificationCode offers several attributes for a deeper view 
 | Name  | Description  | Values  | Default  | Related method(s)  |
 |:---:|:---:|:---:|:---:|:---:|
 | Builder  | Creates a builder for an alert dialog that uses the default alert dialog theme  | `Context`  | N/A  | `Builder()`  |
-| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | N/A  | `setIcon()`  |
+| Icon  |  Set the drawable resource to be used in the icon  | `Int`  | `R.mipmap.ic_launcher_round` | `setIcon()`  |
 | Icon Tint Color  | Set background tint for icon  | `Int` or `rgb(R,G,B)`  | N/A  | `setIconTintColor()`  |
 | Icon Tint Color  | Set background tint for icon  | `IntRes` | N/A  | `setIconTintColorRes()`  |
 | Title  | Set the title displayed  | `String`, `Int`  | N/A  | `setTitle()`  |
 | Message  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessage()`  |
+| Message OTP  | Sets the message to display  | `String`, `Int`  | N/A  | `setMessageOTP()`  |
 | NeedReason  | Specify the reason for the action  | `Boolean`  | `true`  | `setNeedReason()`  |
 | Cancelable  | Sets whether the dialog is cancelable or not  | `Boolean`  | `false`  | `setCancelable()`  |
 | Code Text Length | Set input code length  | `Int`  | `4`  | `setInputCodeLength()`  |
 | Code Text Mask | Set input code mask  | `String`  | `DEFAULT_MASKED`  | `setInputCodeMask()`  |
 | Code Text Visible | Sets whether text input code is visible or not  | `Boolean`  | `true`  | `setInputCodeTextVisible()`  |
+| Show Icon | Sets whether the dialog icon should be displayed  | `Boolean`  | `true`  | `setShowIcon()`  |
+| Message OTP Visible | Sets whether the OTP code message is visible or not | `Boolean`  | `true`  | `setMessageOTPVisible()`  |
 | Box Corner  | Set the corner radius of the `TextInputLayout` | `float`  | `10f`  | `setBoxCornerRadius()`  |
 | First Input | Add input text | `InputCodeExtra`  | N/A  | `setInputFirstExtra()`  |
 | Second Input | Add input text | `InputCodeExtra`  | N/A  | `setInputSecondExtra()`  |
