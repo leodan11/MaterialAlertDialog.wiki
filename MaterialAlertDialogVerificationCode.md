@@ -12,6 +12,7 @@ MaterialAlertDialogVerificationCode.Builder(applicationContext)
             .setIcon(R.drawable.ic_resource)
             .setTitle("Lorem Ipsum")
             .setMessage("What is Lorem Ipsum?")
+            .setMessageOTP("Enter code below")
             .setCancelable(false)
             .setPositiveButton(object : DialogAlertInterface.OnClickVerificationCodeListener {
                 override fun onClick(dialog: DialogAlertInterface, code: String, reason: String?, firstInput: String?, secondInput: String?) {
