@@ -12,6 +12,7 @@ MaterialAlertDialogSignIn.Builder(applicationContext)
             .setIcon(R.drawable.ic_resource)
             .setTitle("Lorem Ipsum")
             .setCancelable(false)
+            .setMessageOTP("Enter code below")
             .setPositiveButton(object : DialogAlertInterface.OnClickSignInListener {
                 override fun onClick(dialog: DialogAlertInterface, username: String, password: String) {
                     TODO("Not yet implemented")
